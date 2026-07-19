@@ -1,0 +1,8 @@
+How to Run (Command Line)
+
+
+Train - python -c "from src.train import train; import yaml; train(yaml.safe_load(open('config.yaml')))"
+
+Evaluate - python -c "from src.evaluate import evaluate; import yaml; evaluate(yaml.safe_load(open('config.yaml')))"
+
+Predict - python -c "from src.predict import predict; import yaml; predict('test.jpg', yaml.safe_load(open('config.yaml')))"

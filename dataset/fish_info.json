@@ -1,0 +1,102 @@
+[
+  {
+    "id": "chikkya_churi",
+    "bangla_name": "চইক্ক্যা ছুরি",
+    "english_name": "Chikkya Churi",
+    "category": "Local variant of Ribbon Fish",
+    "scientific_name": "Lepturacanthus savala",
+    "scientific_reference_name": "Savalai Hairtail",
+    "family": "Trichiuridae",
+    "order": "Scombriformes",
+    "habitat": "Marine",
+    "origin": "Bay of Bengal, Bangladesh",
+    "market_type": "Dried fish (Shutki)",
+    "physical_characteristics": {
+      "shape": "Long ribbon-like body",
+      "texture": "Thin and soft after drying",
+      "color": "Silver-gray",
+      "size": "Small to medium"
+    },
+    "nutrition": {
+      "protein": "High",
+      "calcium": "Moderate",
+      "fat": "Low"
+    },
+    "popular_dish": ["Shutki Bhorta", "Spicy Fry"]
+  },
+  {
+    "id": "jati_churi",
+    "bangla_name": "জাতি ছুরি",
+    "english_name": "Jati Churi",
+    "category": "Local variant of Largehead Hairtail",
+    "scientific_name": "Trichiurus lepturus",
+    "scientific_reference_name": "Largehead Hairtail",
+    "family": "Trichiuridae",
+    "order": "Scombriformes",
+    "habitat": "Marine",
+    "origin": "Bay of Bengal",
+    "market_type": "Dried fish (Shutki)",
+    "physical_characteristics": {
+      "shape": "Flat elongated body",
+      "texture": "Firm after drying",
+      "color": "Bright silver",
+      "size": "Medium to large"
+    },
+    "nutrition": {
+      "protein": "Very high",
+      "calcium": "High",
+      "omega_3": "Present"
+    },
+    "popular_dish": ["Dry Fish Curry", "Fried Shutki"]
+  },
+  {
+    "id": "gudailla_churi",
+    "bangla_name": "গুডাইল্যা ছুরি",
+    "english_name": "Gudailla Churi",
+    "category": "Local market variant of Ribbon Fish",
+    "scientific_name": "Eupleurogrammus muticus",
+    "scientific_reference_name": "Smallhead Hairtail",
+    "family": "Trichiuridae",
+    "order": "Scombriformes",
+    "habitat": "Marine",
+    "origin": "Coastal Bangladesh",
+    "market_type": "Dried fish (Shutki)",
+    "physical_characteristics": {
+      "shape": "Ribbon-shaped",
+      "texture": "Dry and rough",
+      "color": "Dark silver",
+      "size": "Medium"
+    },
+    "nutrition": {
+      "protein": "High",
+      "calcium": "Rich",
+      "fat": "Low"
+    },
+    "popular_dish": ["Shutki Bhorta", "Traditional Coastal Curry"]
+  },
+  {
+    "id": "fara_churi",
+    "bangla_name": "ফারা ছুরি",
+    "english_name": "Fara Churi",
+    "category": "Ribbon Fish",
+    "scientific_name": "Trichiurus gangeticus",
+    "scientific_reference_name": "Largehead Hairtail / Ribbon Fish",
+    "family": "Trichiuridae",
+    "order": "Scombriformes",
+    "habitat": "Marine",
+    "origin": "Bay of Bengal",
+    "market_type": "Dried fish (Shutki)",
+    "physical_characteristics": {
+      "shape": "Very long ribbon-like body",
+      "texture": "Firm and dry",
+      "color": "Silver-white",
+      "size": "Large"
+    },
+    "nutrition": {
+      "protein": "Very high",
+      "calcium": "High",
+      "omega_3": "Rich"
+    },
+    "popular_dish": ["Fried Ribbon Fish", "Shutki Bhorta"]
+  }
+]
